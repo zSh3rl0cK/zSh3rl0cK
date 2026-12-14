@@ -71,7 +71,7 @@ Always learning, breaking things and refactoring ideas (and code).
 
 <p align="center">
   <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=31snwexylx5a4vhaphvpzkol73py&redirect=true">
-    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31snwexylx5a4vhaphvpzkol73py&cover_image=false&theme=default&show_offline=false&background_color=0b1626&interchange=false&bar_color=1f8fff&bar_color_cover=false" alt="Now playing on Spotify">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31snwexylx5a4vhaphvpzkol73py&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false">
   </a>
 </p>
 
